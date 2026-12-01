@@ -247,3 +247,15 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Contributing Guide](docs/wiki/Co
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Project policies
+
+- [SECURITY](SECURITY.md)
+- [CODE OF CONDUCT](CODE_OF_CONDUCT.md)
+- [CHANGELOG](CHANGELOG.md)
+
+## Support development
+
+If AgentInvestigate is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+
+Part of the [PMGate ecosystem](https://pmgate.ai/).
