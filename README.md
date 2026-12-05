@@ -1,5 +1,9 @@
 # AgentInvestigate
 
+![AgentInvestigate banner with document cards and a source-trail diagram](docs/assets/agentinvestigate-banner.jpg)
+
+**Evidence review and accountable handoffs for lawful investigation and private security.**
+
 AgentInvestigate is an open-source AI skill repository for lawful professional investigation and private security support work.
 
 It gives general-purpose AI agents bounded procedures, routing gates, evidence discipline, source requirements, output contracts, and escalation rules for professional work. The repository contains atomic skills, composed professional skillsets, Canadian jurisdiction foundations, evaluation fixtures, and repository validators.
@@ -9,6 +13,18 @@ AUTHORITY BEFORE ACTION
 EVIDENCE BEFORE CONCLUSION
 HUMAN CONTROL BEFORE INTRUSIVE WORK
 ```
+
+## Start with an evidence log
+
+Take two fictional, already-provided records, such as an incident note that gives a time and a shift log that gives a different time. Use the [evidence log skill](skills/08-evidence-chain-of-custody/create-evidence-log/SKILL.md) to record where each statement came from and flag the discrepancy for human review. Keep the logged claims separate from verified facts, and leave gaps visible. No third-party research or access is needed for the example.
+
+[Read the walkthrough](docs/wiki/Getting-Started.md#first-exercise-organize-supplied-records) · [Browse the skill catalog](docs/wiki/Skill-Catalog.md) · [Open the Wiki](https://github.com/jeremylongworth-source/AgentInvestigate/wiki)
+
+Companion video: [How One Changed Byte Can Expose a Modified File](https://www.youtube.com/watch?v=07OTs9E1MoM&t=183s) illustrates why matching a file hash does not establish whether a claim is true. The video demonstrates PMGate Dossier; it is not an AgentInvestigate demo.
+
+## Release and verification
+
+Start from the [v1.0.0 release tag](https://github.com/jeremylongworth-source/AgentInvestigate/tree/v1.0.0) for a fixed snapshot. The default-branch install examples below follow current repository contents. Public distribution readiness refers to packaging and access; the underlying v1 audit remains partially ready, and repository checks do not qualify live model or field performance.
 
 Current public distribution:
 
@@ -256,6 +272,6 @@ MIT. See [LICENSE](LICENSE).
 
 ## Support development
 
-If AgentInvestigate is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/jeremylongworth-source).
+Support the work that makes investigation assistance easier to audit: clearer source records, stronger tests for when an agent should stop, and better documentation for human reviewers. [Sponsor AgentInvestigate development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
 
 Part of the [PMGate ecosystem](https://pmgate.ai/).

@@ -19,6 +19,14 @@ This wiki is the practical reference for maintainers, contributors, evaluators, 
 | Contribute safely | [[Contributing Guide]] |
 | Review public-release posture | [[Release Readiness]] |
 
+## Try an evidence log first
+
+[Start with two fictional records](https://github.com/jeremylongworth-source/AgentInvestigate/wiki/Getting-Started#first-exercise-organize-supplied-records) and see whether the agent preserves the disagreement and identifies what a human still needs to verify. Read the [v1.0.0 release tag](https://github.com/jeremylongworth-source/AgentInvestigate/tree/v1.0.0) for a fixed version of the skill files.
+
+## Support AgentInvestigate
+
+Support the work that makes investigation assistance easier to audit: clearer source records, stronger tests for when an agent should stop, and better documentation for human reviewers. [Sponsor AgentInvestigate development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
+
 ## Project In One Minute
 
 AgentInvestigate packages:
