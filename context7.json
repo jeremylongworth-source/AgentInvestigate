@@ -1,0 +1,33 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "PMGate AgentInvestigate",
+  "description": "Bounded evidence review, source provenance, and documented escalation for lawful investigation and private security support.",
+  "branch": "main",
+  "folders": [
+    "docs/wiki",
+    "docs/release"
+  ],
+  "excludeFolders": [
+    "skills",
+    "skillsets",
+    "specializations",
+    "tests",
+    "scripts",
+    "docs/evaluation",
+    "docs/development"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "changelog.md",
+    "LICENSE.md",
+    "license.md",
+    "CODE_OF_CONDUCT.md",
+    "_Footer.md",
+    "_Sidebar.md"
+  ],
+  "rules": [
+    "Start with the fictional evidence-log exercise. Record provenance, uncertainty, and conflicting claims separately from verified facts.",
+    "Never infer authority or qualified professional approval from repository output. Preserve scope, source access, privacy, jurisdiction, and human review requirements.",
+    "Treat v1.0.0 as the tagged snapshot and public distribution readiness as distinct from live, legal, operational, or professional qualification."
+  ]
+}
